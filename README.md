@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+Ruslan Sorokin - Junior Sysadmin (Linux, Windows, MikroTik, Ansible). Open to remote & relocation.
+🌱 I’m currently learning DevOps skills.
+📫 How to reach me: rs.sorokin2016@yandex.ru
 <!--
 **RusSor4/RusSor4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
